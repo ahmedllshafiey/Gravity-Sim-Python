@@ -1,0 +1,21 @@
+# Screen
+WIDTH, HEIGHT = 1000, 700
+FPS = 120
+
+# Physics
+G = 0.5
+DT = 1 / FPS
+SOFTENING = 0.8
+
+# Camera
+ZOOM_SPEED = 0.8
+PAN_SPEED = 20
+
+# Colors
+BLACK = (0, 0, 0)
+YELLOW = (255, 200, 0)
+BLUE = (100, 150, 255)
+RED = (255, 100, 100)
+GREEN = (100, 255, 100)
+WHITE = (230, 230, 230)
+GRAY = (120, 120, 120)
